@@ -24,19 +24,19 @@ describe('AuthService', () => {
 
     const mockUser = {
         id: 1,
-        firstName: 'Batool',
-        lastName: 'Azzam',
-        email: 'batool@gmail.com',
-        username: 'batool2azzam',
+        firstName: 'Alex',
+        lastName: 'Rivera',
+        email: 'alex.rivera@example.com',
+        username: 'alex_rivera',
         password: 'password123',
         isVerified: false,
     };
 
     const mockRegisterDto: RegisterDto = {
-        firstName: 'Batool',
-        lastName: 'Azzam',
-        email: 'batool@gmail.com',
-        username: 'batool2azzam',
+        firstName: 'Alex',
+        lastName: 'Rivera',
+        email: 'alex.rivera@example.com',
+        username: 'alex_rivera',
         password: 'password123',
     };
 
@@ -144,7 +144,7 @@ describe('AuthService', () => {
             expect(mailService.sendMail).toHaveBeenCalledWith(
                 mockUser.email,
                 'Verify your account',
-                expect.stringContaining('Welcome, Batool!')
+                expect.stringContaining('Welcome, Alex!')
             );
             expect(sequelize.transaction).toHaveBeenCalled();
         });

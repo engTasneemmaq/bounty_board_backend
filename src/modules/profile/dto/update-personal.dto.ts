@@ -2,12 +2,12 @@ import { IsOptional, IsString, IsInt, IsArray, IsUrl, IsNumber, ArrayNotEmpty } 
 import { ApiPropertyOptional } from '@nestjs/swagger';
 
 export class UpdatePersonalDto {
-    @ApiPropertyOptional({ example: 'Batool' })
+    @ApiPropertyOptional({ example: 'Alex' })
     @IsOptional()
     @IsString()
     firstName?: string;
 
-    @ApiPropertyOptional({ example: 'Azzam' })
+    @ApiPropertyOptional({ example: 'Rivera' })
     @IsOptional()
     @IsString()
     lastName?: string;
@@ -38,7 +38,7 @@ export class UpdatePersonalDto {
     @IsString()
     currentPosition?: string;
 
-    @ApiPropertyOptional({ example: 'https://batool.dev' })
+    @ApiPropertyOptional({ example: 'https://example.dev' })
     @IsOptional()
     @IsUrl()
     personalWebsite?: string;

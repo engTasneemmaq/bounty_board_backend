@@ -3,21 +3,21 @@ import { IsEmail, IsNotEmpty, IsString, MinLength, Matches, MaxLength } from 'cl
 import { ApiProperty } from '@nestjs/swagger';
 
 export class RegisterDto {
-  @ApiProperty({ example: 'Batool', description: 'First name of the user' })
+  @ApiProperty({ example: 'Alex', description: 'First name of the user' })
   @IsString()
   @IsNotEmpty()
   firstName: string;
 
-  @ApiProperty({ example: 'Azzam', description: 'Last name of the user' })
+  @ApiProperty({ example: 'Rivera', description: 'Last name of the user' })
   @IsString()
   @IsNotEmpty()
   lastName: string;
 
-  @ApiProperty({ example: 'batool@gmail.com', description: 'User email address' })
+  @ApiProperty({ example: 'alex.rivera@example.com', description: 'User email address' })
   @IsEmail()
   email: string;
 
-  @ApiProperty({ example: 'batoo2azzam', description: 'Unique username for the user' })
+  @ApiProperty({ example: 'alex_rivera', description: 'Unique username for the user' })
   @IsString()
   @MinLength(3)
   @MaxLength(30)

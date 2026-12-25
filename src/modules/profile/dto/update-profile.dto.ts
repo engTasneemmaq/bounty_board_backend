@@ -43,7 +43,7 @@ export class UpdateProfileDto {
     @IsString({ each: true })
     languages?: string[];
 
-    @ApiPropertyOptional({ example: 'Palestine' })
+    @ApiPropertyOptional({ example: 'Jordan' })
     @IsOptional()
     @IsString()
     country?: string;
@@ -53,7 +53,7 @@ export class UpdateProfileDto {
     @IsString()
     bio?: string;
 
-    @ApiPropertyOptional({ example: 'https://linkedin.com/in/batool' })
+    @ApiPropertyOptional({ example: 'https://linkedin.com/in/example-user' })
     @IsOptional()
     @IsUrl()
     linkedInUrl?: string;
