@@ -81,10 +81,9 @@ async function bootstrap() {
       bearerFormat: 'JWT',
       description: 'Enter JWT token received after login.'
     }, 'access-token')
-    .setContact('Bounty Board Team', 'https://github.com/admin-MENADevs/Bounty_Board_Project_Backend', 'MENA1138@menadevs.io')
-    .setExternalDoc('Find more info here', 'https://github.com/admin-MENADevs/Bounty_Board_Project_Backend')
+    .setContact('Tasnim Ali Makableh', 'https://github.com/engTasneemmaq/bounty_board_backend', 'tasneemmaq89@gmail.com')
+    .setExternalDoc('Repository and setup guide', 'https://github.com/engTasneemmaq/bounty_board_backend')
     .addServer('http://localhost:3000', 'Local development server')
-    .addServer('https://api.bountyboard.com', 'Production server comming soon')
     .build();
   const document = SwaggerModule.createDocument(app, config);
   SwaggerModule.setup('api', app, document);
