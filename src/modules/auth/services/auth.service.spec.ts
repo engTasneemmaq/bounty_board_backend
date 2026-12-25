@@ -231,12 +231,27 @@ describe('AuthService', () => {
 
     describe('validateUser', () => {
         beforeEach(() => {
+            mockedBcrypt.compare.mockReset();
             mockedBcrypt.compare.mockResolvedValue(true as never);
         });
 
         it('should return user data when credentials are valid and email is verified', async () => {
             // Arrange
-            const verifiedUser = { ...mockUser, isVerified: true };
+            const verifiedUser = {
+                ...mockUser,
+                isVerified: true,
+                toJSON() {
+                    return {
+                        id: this.id,
+                        firstName: this.firstName,
+                        lastName: this.lastName,
+                        email: this.email,
+                        username: this.username,
+                        password: this.password,
+                        isVerified: this.isVerified,
+                    };
+                },
+            };
             userModel.findOne.mockResolvedValue(verifiedUser);
 
             // Act
